@@ -13,7 +13,7 @@ function MyOrders() {
     const fetchOrders = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/orders/my-orders",
+          "https://iphone-store-backend-1qex.onrender.com/api/orders/my-orders",
           {
             headers: {
               Authorization: `Bearer ${token}`,

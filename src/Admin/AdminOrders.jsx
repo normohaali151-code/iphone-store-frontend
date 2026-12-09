@@ -13,7 +13,7 @@ function AdminOrders() {
 
   const fetchOrders = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/orders", {
+      const response = await fetch("https://iphone-store-backend-1qex.onrender.com/api/orders", {
         headers,
       });
 
@@ -36,7 +36,7 @@ function AdminOrders() {
   const updateStatus = async (id, status) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/orders/${id}/status`,
+        `https://iphone-store-backend-1qex.onrender.com/api/orders/${id}/status`,
         {
           method: "PATCH",
           headers,
@@ -62,7 +62,7 @@ function AdminOrders() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/orders/${id}`,
+        `https://iphone-store-backend-1qex.onrender.com/api/orders/${id}`,
         {
           method: "DELETE",
           headers,

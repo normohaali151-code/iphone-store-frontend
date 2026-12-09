@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useAuth } from "../context/AuthContext";
 
-const API = "http://localhost:5000/api/users";
+const API = "https://iphone-store-backend-1qex.onrender.com/api/users";
 
 function AdminUsers() {
   const { token, user } = useAuth();

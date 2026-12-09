@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 import { upload } from "@imagekit/javascript";
 import { useAuth } from "../context/AuthContext";
 
-const API = "http://localhost:5000/api/products";
-const IMAGEKIT_AUTH = "http://localhost:5000/api/imagekit/auth";
+const API = "https://iphone-store-backend-1qex.onrender.com/api/products";
+const IMAGEKIT_AUTH = "https://iphone-store-backend-1qex.onrender.com/api/imagekit/auth";
 
 function AdminProducts() {
   const { token } = useAuth();

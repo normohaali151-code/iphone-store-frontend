@@ -33,7 +33,7 @@ function Checkout() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/orders",
+        "https://iphone-store-backend-1qex.onrender.com/api/orders",
         {
           method: "POST",
           headers: {

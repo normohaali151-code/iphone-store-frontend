@@ -12,7 +12,7 @@ function Home() {
     const fetchProducts = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/products"
+          "https://iphone-store-backend-1qex.onrender.com/api/products"
         );
 
         if (!response.ok) {

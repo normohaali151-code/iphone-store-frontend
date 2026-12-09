@@ -24,9 +24,9 @@ function AdminDashboard() {
 
         const [productsRes, ordersRes, usersRes] =
           await Promise.all([
-            fetch("http://localhost:5000/api/products", { headers }),
-            fetch("http://localhost:5000/api/orders", { headers }),
-            fetch("http://localhost:5000/api/users", { headers }),
+            fetch("https://iphone-store-backend-1qex.onrender.com/api/products", { headers }),
+            fetch("https://iphone-store-backend-1qex.onrender.com/api/orders", { headers }),
+            fetch("https://iphone-store-backend-1qex.onrender.com/api/users", { headers }),
           ]);
 
         if (!productsRes.ok || !ordersRes.ok || !usersRes.ok) {
